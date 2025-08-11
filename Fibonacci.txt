@@ -1,0 +1,203 @@
+This file represents approximation of Golden Ratio based on converging 100xloop
+
+1 Golden Ratio = 1.00000
+
+2 Golden Ratio = 2.00000
+
+3 Golden Ratio = 1.50000
+
+4 Golden Ratio = 1.66667
+
+5 Golden Ratio = 1.60000
+
+6 Golden Ratio = 1.62500
+
+7 Golden Ratio = 1.61538
+
+8 Golden Ratio = 1.61905
+
+9 Golden Ratio = 1.61765
+
+10 Golden Ratio = 1.61818
+
+11 Golden Ratio = 1.61798
+
+12 Golden Ratio = 1.61806
+
+13 Golden Ratio = 1.61803
+
+14 Golden Ratio = 1.61804
+
+15 Golden Ratio = 1.61803
+
+16 Golden Ratio = 1.61803
+
+17 Golden Ratio = 1.61803
+
+18 Golden Ratio = 1.61803
+
+19 Golden Ratio = 1.61803
+
+20 Golden Ratio = 1.61803
+
+21 Golden Ratio = 1.61803
+
+22 Golden Ratio = 1.61803
+
+23 Golden Ratio = 1.61803
+
+24 Golden Ratio = 1.61803
+
+25 Golden Ratio = 1.61803
+
+26 Golden Ratio = 1.61803
+
+27 Golden Ratio = 1.61803
+
+28 Golden Ratio = 1.61803
+
+29 Golden Ratio = 1.61803
+
+30 Golden Ratio = 1.61803
+
+31 Golden Ratio = 1.61803
+
+32 Golden Ratio = 1.61803
+
+33 Golden Ratio = 1.61803
+
+34 Golden Ratio = 1.61803
+
+35 Golden Ratio = 1.61803
+
+36 Golden Ratio = 1.61803
+
+37 Golden Ratio = 1.61803
+
+38 Golden Ratio = 1.61803
+
+39 Golden Ratio = 1.61803
+
+40 Golden Ratio = 1.61803
+
+41 Golden Ratio = 1.61803
+
+42 Golden Ratio = 1.61803
+
+43 Golden Ratio = 1.61803
+
+44 Golden Ratio = 1.61803
+
+45 Golden Ratio = 1.61803
+
+46 Golden Ratio = 1.61803
+
+47 Golden Ratio = 1.61803
+
+48 Golden Ratio = 1.61803
+
+49 Golden Ratio = 1.61803
+
+50 Golden Ratio = 1.61803
+
+51 Golden Ratio = 1.61803
+
+52 Golden Ratio = 1.61803
+
+53 Golden Ratio = 1.61803
+
+54 Golden Ratio = 1.61803
+
+55 Golden Ratio = 1.61803
+
+56 Golden Ratio = 1.61803
+
+57 Golden Ratio = 1.61803
+
+58 Golden Ratio = 1.61803
+
+59 Golden Ratio = 1.61803
+
+60 Golden Ratio = 1.61803
+
+61 Golden Ratio = 1.61803
+
+62 Golden Ratio = 1.61803
+
+63 Golden Ratio = 1.61803
+
+64 Golden Ratio = 1.61803
+
+65 Golden Ratio = 1.61803
+
+66 Golden Ratio = 1.61803
+
+67 Golden Ratio = 1.61803
+
+68 Golden Ratio = 1.61803
+
+69 Golden Ratio = 1.61803
+
+70 Golden Ratio = 1.61803
+
+71 Golden Ratio = 1.61803
+
+72 Golden Ratio = 1.61803
+
+73 Golden Ratio = 1.61803
+
+74 Golden Ratio = 1.61803
+
+75 Golden Ratio = 1.61803
+
+76 Golden Ratio = 1.61803
+
+77 Golden Ratio = 1.61803
+
+78 Golden Ratio = 1.61803
+
+79 Golden Ratio = 1.61803
+
+80 Golden Ratio = 1.61803
+
+81 Golden Ratio = 1.61803
+
+82 Golden Ratio = 1.61803
+
+83 Golden Ratio = 1.61803
+
+84 Golden Ratio = 1.61803
+
+85 Golden Ratio = 1.61803
+
+86 Golden Ratio = 1.61803
+
+87 Golden Ratio = 1.61803
+
+88 Golden Ratio = 1.61803
+
+89 Golden Ratio = 1.61803
+
+90 Golden Ratio = 1.61803
+
+91 Golden Ratio = 1.61803
+
+92 Golden Ratio = 1.61803
+
+93 Golden Ratio = 1.61803
+
+94 Golden Ratio = 1.61803
+
+95 Golden Ratio = 1.61803
+
+96 Golden Ratio = 1.61803
+
+97 Golden Ratio = 1.61803
+
+98 Golden Ratio = 1.61803
+
+99 Golden Ratio = 1.61803
+
+100 Golden Ratio = 1.61803
+
+ Final Golden Ratio = 1.61803
